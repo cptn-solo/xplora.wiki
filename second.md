@@ -1,4 +1,4 @@
 test
 [[Home]]
 
-[Home](Home.md)
+[Home](Home)
